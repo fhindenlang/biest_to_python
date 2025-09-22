@@ -120,13 +120,13 @@ class CMakeBuild(build_ext):
 # The information here can also be placed in setup.cfg - better separation of
 # logic and declaration, and simpler if you include description/version in a file.
 setup(
-    name="virtual_casing",
+    name="vacuum_field",
     version="0.1.0",
     author="Dhairya Malhotra, Manas Rachh, Bharat Medasani",
     author_email="mbkumar@gmail.com",
-    description="Python Wrapper for Virtual Casing",
+    description="Python Wrapper for exterior and interior vacuum fields computed by BIEST",
     long_description="",
-    ext_modules=[CMakeExtension("virtual_casing")],
+    ext_modules=[CMakeExtension("vacuum_field")],
     cmdclass={"build_ext": CMakeBuild},
     zip_safe=False,
     #extras_require={"test": ["pytest>=6.0"]},

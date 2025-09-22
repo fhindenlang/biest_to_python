@@ -30,7 +30,7 @@ PYBIND11_MODULE(vacuum_field, m) {
         .value("Stell", biest::SurfType::Stell)                                 // 250 x 50
         .value("W7X_", biest::SurfType::W7X_);
 
-    py::class_<biest::ExtVacuumField<double>>(m, "vacuum_field")
+    py::class_<biest::ExtVacuumField<double>>(m, "ext_vacuum_field")
         .def(py::init<>())
         .def("Setup", &biest::ExtVacuumField<double>::Setup)
         .def("ComputeBdotN", &biest::ExtVacuumField<double>::ComputeBdotN)
